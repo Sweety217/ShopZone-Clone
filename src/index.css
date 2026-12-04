@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+.productCards{
+    display: grid;
+grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+}
+.productSlice{
+        display: grid;
+grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
