@@ -25,7 +25,7 @@ function Product() {
     </p>
   </div>
 </section>
-           <div className="p-5 sm:p-8 md:p-10 productCards gap-5 md:gap-7 bg-neutral-950">
+           <div className="p-6 sm:p-8 md:p-10 productCards gap-5 md:gap-7 bg-neutral-950">
              {
                 product?.map((item)=>(
                     <Cards key={item.id} product={item} />

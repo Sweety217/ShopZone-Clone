@@ -29,7 +29,7 @@ function Footer() {
 
         <div>
           <h4 className="text-sm font-semibold uppercase tracking-widest text-white">Quick Links</h4>
-          <ul className="mt-5 space-y-3 text-base">
+          <ul className="mt-5 space-y-3 text-sm sm:text-base">
             <li><NavLink to="/" className="transition hover:text-amber-400">Home</NavLink></li>
             <li><NavLink to="/about" className="transition hover:text-amber-400">About</NavLink></li>
             <li><NavLink to="/products" className="transition hover:text-amber-400">Products</NavLink></li>
@@ -39,7 +39,7 @@ function Footer() {
 
         <div>
           <h4 className="text-sm font-semibold uppercase tracking-widest text-white">Categories</h4>
-          <ul className="mt-5 space-y-3 text-base">
+          <ul className="mt-5 space-y-3 text-sm sm:text-base">
             <li><NavLink to="/products" className="transition hover:text-amber-400">Beauty</NavLink></li>
             <li><NavLink to="/products" className="transition hover:text-amber-400">Fragrances</NavLink></li>
             <li><NavLink to="/products" className="transition hover:text-amber-400">Furniture</NavLink></li>
@@ -49,7 +49,7 @@ function Footer() {
 
         <div className="col-span-2 lg:col-span-1">
           <h4 className="text-sm font-semibold uppercase tracking-widest text-white">Contact Us</h4>
-          <ul className="mt-5 space-y-3 text-base">
+          <ul className="mt-5 space-y-3 text-sm sm:text-base">
             <li className="flex items-start gap-3">
               <span>📍</span>
               <span>Kolkata, West Bengal, India</span>

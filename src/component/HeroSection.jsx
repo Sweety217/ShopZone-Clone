@@ -11,7 +11,7 @@ function HeroSection() {
         className="absolute inset-0 h-full w-full object-cover"
       />
 
-      <div className="absolute inset-0 bg-black/20 sm:bg-linear-to-r sm:from-black/75 sm:via-black/55 sm:to-black/10" />
+      <div className="absolute inset-0 bg-black/60 sm:bg-linear-to-r sm:from-black/75 sm:via-black/55 sm:to-black/10" />
 
       <div className="relative mx-auto flex min-h-120 max-w-7xl items-center px-4 pb-16 pt-16 sm:h-144 sm:px-6 sm:pb-20 lg:h-160 lg:px-8">
         <div className="max-w-xl">
