@@ -38,7 +38,7 @@ function ProductCard({ product }) {
             <p className="text-xs text-neutral-500 line-through">${oldPrice}</p>
           </div>
 
-          <button className="w-full rounded-full bg-amber-500 px-4 py-2 text-xs font-bold text-neutral-950 transition hover:bg-amber-400 sm:w-auto sm:px-5 sm:py-2.5">
+          <button className="w-full rounded-full bg-amber-500 px-4 text-xs font-bold text-neutral-950 transition hover:bg-amber-400 sm:w-auto sm:px-5 sm:py-2.5">
             Add to Cart
           </button>
         </div>

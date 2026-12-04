@@ -57,7 +57,7 @@ function Home() {
           </NavLink>
         </div>
 
-        <div className="p-5 md:p-10 productSlice gap-5 md:gap-7 bg-neutral-950">
+        <div className="p-5 md:p-10 productSlice gap-7 bg-neutral-950">
         {
                 product?.slice(0,4).map((item)=>(
                     <Cards key={item.id} product={item} />
